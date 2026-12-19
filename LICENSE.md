@@ -1,11 +1,10 @@
-Gulf of Khambhat Freshwater Reservoir Project (GoKh) archive
 Copyright 2026 Dilip D. Patel
 
-Any individual, public agency or institution may use this material freely, without charge.
+This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/
 
-The documents, notes, scripts and figures in this repository are released under the
-Creative Commons Attribution 4.0 International licence (CC BY 4.0).
-Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+You are free to share and adapt the material for any purpose, even commercially, provided you give
+appropriate credit, provide a link to the licence, and indicate if changes were made.
 
-The GEBCO 2026 grid extracts in data/enclosure4_gebco2026/ are not covered by this licence.
-They remain under GEBCO's own terms of use, a copy of which is in that folder.
+Exception: the GEBCO 2026 grid extracts inside docs/99_GoKh_Data_and_Scripts_for_specialists_19-12-26.zip
+remain under GEBCO's own terms of use, which are included in that file.
